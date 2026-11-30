@@ -1,6 +1,13 @@
-<h1>Hello, I'm Caleb! <br/><a href="https://github.com/GhoulTurtle">Programmer</a>, <a href="https://www.linkedin.com/in/caleb-richardson-402b94272/">Video Game Designer</a>
+<h1>Hello, I'm Caleb! <br/><a href="https://github.com/GhoulTurtle">Programmer</a>, <a href="https://www.linkedin.com/in/caleb-richardson-402b94272/">Game Developer</a>
 
 <h2>Commercial Projects:</h2>
+
+- <b><a href=https://store.steampowered.com/app/3019020/Unseen_Beings/>Unseen Beings (Solo Developer, 2026)</a></b>
+  - Planned, Developed, and Marketeing
+    
+  - Level Design, Environmental Art, and Character Modeling
+    
+  - AI Horror Enemy, Item System, and Dialogue System
 
 - <b><a href=https://store.steampowered.com/app/2977590/The_Depths_of_Avalon/>The Depths of Avalon (Programming Lead, 2024)</a></b>
   - Character System
