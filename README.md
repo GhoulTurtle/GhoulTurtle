@@ -3,7 +3,7 @@
 <h2>Commercial Projects:</h2>
 
 - <b><a href=https://store.steampowered.com/app/3019020/Unseen_Beings/>Unseen Beings (Solo Developer, 2026)</a></b>
-  - Planned, Developed, and Marketing
+  - Planning, Development, and Marketing
     
   - Level Design, Environmental Art, and Character Modeling
     
